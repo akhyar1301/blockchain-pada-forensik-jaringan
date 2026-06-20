@@ -1,0 +1,21 @@
+Tugas-blockchain-pada-forensik-jaringan/
+│
+├── evidence/
+│   ├── PCAP01_22040700083.pcap
+│   ├── PCAP02_22040700083.pcap
+│   ├── PCAP03_22040700083.pcap
+│   ├── PCAP04_22040700083.pcap
+│   └── PCAP05_22040700083.pcap
+│
+├── sourcecode/
+│   └── blockchain_pcap.py
+│
+├── screenshot/
+│   ├── hashing_result.png
+│   ├── blockchain_result.png
+│   └── validation_result.png
+│
+├── report/
+│   └── laporan.pdf
+│
+└── README.md
